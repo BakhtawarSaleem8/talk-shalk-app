@@ -20,7 +20,7 @@ app.use(express.json());
 app.use(cookieParser());
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: true, // reflects whatever origin made the request — effectively "allow all" while keeping credentials working
     credentials: true,
   })
 );
